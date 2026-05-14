@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Price Checker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="card">
+         <h1>Price Checker</h1>
+        <div class="add-row"> <input type="text" id = "ticker-input" placeholder="Enter Ticker (e.g. AAPL)">
+         <button onclick="addTicker()">Add</button> </div>
+         <button class="refresh-btn" onclick="refreshAll()">Refresh Prices</button>
+           <ul id="ticker-list"></ul>
+    </div>
+
+    
+    <script src="app.js"></script>
+</body>
+</html>

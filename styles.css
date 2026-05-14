@@ -1,0 +1,112 @@
+* { /* CSS Reset. Makes sure all elements on page are clean slate rather than following the standard which can mess up the layout */
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    min-height: 100vh; /* How to actually center the body in the center*/
+    align-items: center;
+    justify-content: center;  
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.card {
+    border: 1px solid #111;
+    border-radius: 12px;
+    background: #f7f7f7;
+    padding: 2rem;
+    width: 100%;
+    max-width: 480px;
+}
+
+h1 {
+    margin-bottom: 1rem;
+}
+.add-row {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 1rem;
+}
+
+#ticker-input {
+    border: 1px solid #111;
+    border-radius: 4px;
+    padding: 5px 12px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: small;
+    flex: 1;
+}
+
+button {
+    background: #111;
+    color: #f7f7f7;
+    padding: 5px 16px;
+    border-radius: 5px;
+    border:none;
+    cursor: pointer;
+    font-size: small;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+button:hover {
+    background-color: red;
+}
+
+.refresh-btn {
+    width: 100%;
+    background-color:rgb(126, 234, 162);
+    color: #111;
+    margin-bottom: 1.5rem;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 15px;
+}
+.ticker-name {
+    font-weight: 500;
+    flex: 1;
+}
+
+.ticker-price {
+    color: #333;
+    margin-right: 12px;
+    font-family: monospace;
+}
+
+.remove-btn {
+    background: white;
+    color: #999;
+    border: 1px solid #ddd;
+    padding: 9px 12px;
+    font-size: 12px;
+    border-radius: 6px;
+}
+
+.remove-btn:hover {
+    background-color: #fee;
+    color: #c00;
+    border-color: #fcc;    
+}
+
+.empty {
+    text-align: center;
+    color: #999;
+    padding: 1.5rem;
+    font-style: italic;
+}
